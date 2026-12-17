@@ -1,0 +1,6 @@
+{
+  "name": "RoxsLabs",
+  "description": "Aplikasi Barcode & QR Outlet Viewer berbasis sinkronisasi spreadsheet otomatis dengan filter pencarian dan dashboard analitik real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">RoxsLabs</string>
+    <string name="landing_title">ROXSLABS\nBARCODE BASE</string>
+    <string name="landing_subtitle">Sinkronisasi Spreadsheet Otomatis &amp; Analitik Outlet Real-Time</string>
+    <string name="btn_start">MULAI</string>
+    <string name="btn_sync_settings">Source Data</string>
+    <string name="footer_build_by">Build by RoxsLabs</string>
+    <string name="filter_screen_title">Filter Pencarian Data</string>
+    <string name="label_skh_name">SKH NAME</string>
+    <string name="label_muh_name">MUH NAME</string>
+    <string name="label_cycle">CYCLE</string>
+    <string name="label_visit_day">VISIT DAY</string>
+    <string name="btn_show_data">TAMPILKAN DATA</string>
+    <string name="btn_download_pdf">Download as PDF</string>
+    <string name="btn_reset_filter">Reset Filter</string>
+    <string name="dashboard_title">Dashboard &amp; Barcode</string>
+    <string name="tab_viewer">Barcode</string>
+    <string name="tab_table">Semua Data</string>
+    <string name="tab_analytics">Analitik Live</string>
+    <string name="label_outlet_code">OUTLET CODE</string>
+    <string name="label_route_id">ROUTE ID</string>
+    <string name="label_muh_id">MUH ID</string>
+    <string name="label_latitude">LATITUDE</string>
+    <string name="label_longitude">LONGITUDE</string>
+    <string name="label_latlong">LATLONG</string>
+    <string name="label_gps_address">GPS ADDRESS</string>
+    <string name="btn_back">BACK</string>
+    <string name="btn_next">NEXT</string>
+    <string name="sync_now">Sinkron Sekarang</string>
+    <string name="auto_sync_label">Sinkronisasi Otomatis</string>
+</resources>
